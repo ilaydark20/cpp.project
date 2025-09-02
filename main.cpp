@@ -79,7 +79,7 @@ int main(){
     AdventureGame game;
     game.startGame();
     for(int i=0;i<5;i++){
-        cout<<"\n Exploring Location "<< i + 1<<endl;
+        cout<<"\n Exploring Location"<< i + 1<<endl;
         game.ExploreLocation();
         game.displayStatus();
     }
